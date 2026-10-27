@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { deleteLogEntry, listLog } from '../lib/storage';
+import { getWorkout } from '../lib/workouts';
 
 function fmt(iso: string): string {
   const d = new Date(iso);
@@ -21,6 +22,7 @@ export function History() {
               <li key={e.id} className="hcard">
                 <div className="hcard__main">
                   <span className="wcard__title">{e.workoutTitle}</span>
+                  {getWorkout(e.workoutId)?.subtitle && <span className="wcard__sub">{getWorkout(e.workoutId)?.subtitle}</span>}
                   <time dateTime={e.completedAt} className="hcard__date">{fmt(e.completedAt)}</time>
                   {e.note && <span className="hcard__note">{e.note}</span>}
                 </div>

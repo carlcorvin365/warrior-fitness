@@ -73,6 +73,8 @@ textarea.input { resize: vertical; margin-bottom: 12px; }
 .wcard__title { font-size: 21px; font-weight: 700; overflow-wrap: break-word; }
 .wcard__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--muted); font-size: 18px; margin: 0 0 6px; }
 .wcard__link .wcard__meta { margin: 0; }
+.wcard__sub { color: var(--muted); font-size: 17px; }
+.subtitle { color: var(--muted); font-size: 18px; margin: 0 0 10px; }
 .wcard__equip { color: var(--muted); font-size: 17px; margin: 0 0 14px; }
 .wcard__link .wcard__equip { margin: 0; }
 .tag { background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 2px 10px; font-size: 16px; }

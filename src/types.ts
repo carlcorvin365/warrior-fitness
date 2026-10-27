@@ -14,6 +14,8 @@ export interface Workout {
   sourceId: string;
   sourcePage: string;
   notes: string;
+  /** Display-only disambiguation text taken from the Playbook (src/data/subtitles.json). */
+  subtitle?: string;
 }
 
 export interface Source {

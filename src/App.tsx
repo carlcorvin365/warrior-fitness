@@ -1,6 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
+import { App as CapApp } from '@capacitor/app';
 import { APP_NAME } from './config';
-import { useRoute } from './router';
+import { go, useRoute, type Route } from './router';
+import { handleBack } from './lib/backButton';
 import { Home } from './screens/Home';
 import { WorkoutDetail } from './screens/WorkoutDetail';
 import { RunMode } from './screens/RunMode';
@@ -10,6 +12,18 @@ import { NavBar } from './components/NavBar';
 
 export function App() {
   const route = useRoute();
+  const routeRef = useRef<Route>(route);
+  routeRef.current = route;
+
+  // Hardware back button (no-op in a plain browser).
+  useEffect(() => {
+    const sub = CapApp.addListener('backButton', () =>
+      handleBack(routeRef.current, { goHome: () => go('/'), exitApp: () => void CapApp.exitApp() }),
+    );
+    return () => {
+      void sub.then((h) => h.remove());
+    };
+  }, []);
 
   useEffect(() => {
     document.title = APP_NAME;

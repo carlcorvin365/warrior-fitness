@@ -6,6 +6,7 @@ import {
 } from '../lib/timer';
 import { keepAwake, primeAudio, timerEndCue } from '../lib/feedback';
 import { go } from '../router';
+import { setBackOverride } from '../lib/backButton';
 import { CompleteForm } from '../components/CompleteForm';
 
 export function RunMode({ id }: { id: string }) {
@@ -14,11 +15,18 @@ export function RunMode({ id }: { id: string }) {
   const [timer, setTimer] = useState<TimerState | null>(null);
   const [now, setNow] = useState(() => Date.now());
   const [confirmExit, setConfirmExit] = useState(false);
+  const [saved, setSaved] = useState(false);
   const cueFired = useRef(false);
 
   const total = w?.steps.length ?? 0;
   const finished = index >= total;
   const step = w && !finished ? w.steps[index] : null;
+
+  // Hardware back asks before leaving (toggles the prompt; back again = keep going).
+  useEffect(() => {
+    setBackOverride(saved ? null : () => setConfirmExit((v) => !v));
+    return () => setBackOverride(null);
+  }, [saved]);
 
   // Keep the screen on for the whole session.
   useEffect(() => {
@@ -68,7 +76,15 @@ export function RunMode({ id }: { id: string }) {
       <div className="run run--done">
         <h1 className="run__title">Workout complete 💪</h1>
         <p className="run__sub">{w.title}</p>
-        <CompleteForm workout={w} onCancel={leave} />
+        {confirmExit ? (
+          <div className="card" role="alertdialog" aria-label="Leave without saving?">
+            <p className="big-msg">Leave without saving?</p>
+            <button type="button" className="btn btn--danger" onClick={leave}>Leave</button>
+            <button type="button" className="btn" onClick={() => setConfirmExit(false)}>Stay</button>
+          </div>
+        ) : (
+          <CompleteForm workout={w} onCancel={() => setConfirmExit(true)} onSaved={() => setSaved(true)} />
+        )}
       </div>
     );
   }

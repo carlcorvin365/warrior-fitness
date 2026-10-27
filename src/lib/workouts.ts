@@ -1,13 +1,14 @@
 import type { Source, Step, Workout } from '../types';
 import rawWorkouts from '../data/workouts.json';
 import rawSources from '../data/sources.json';
+import rawSubtitles from '../data/subtitles.json';
 
 const str = (v: unknown, d = ''): string => (typeof v === 'string' ? v : d);
 const numOrNull = (v: unknown): number | null =>
   typeof v === 'number' && isFinite(v) && v > 0 ? v : null;
 
 /** Defensive normalisation so a slightly-off content file cannot crash the UI. */
-export function normalizeWorkouts(raw: unknown): Workout[] {
+export function normalizeWorkouts(raw: unknown, subtitles: Record<string, string> = {}): Workout[] {
   if (!Array.isArray(raw)) return [];
   const out: Workout[] = [];
   for (const r of raw) {
@@ -35,6 +36,7 @@ export function normalizeWorkouts(raw: unknown): Workout[] {
       sourceId: str(w.sourceId),
       sourcePage: str(w.sourcePage),
       notes: str(w.notes),
+      subtitle: subtitles[id] || undefined,
     });
   }
   return out;
@@ -54,7 +56,7 @@ export function normalizeSources(raw: unknown): Source[] {
     }));
 }
 
-export const WORKOUTS: Workout[] = normalizeWorkouts(rawWorkouts);
+export const WORKOUTS: Workout[] = normalizeWorkouts(rawWorkouts, rawSubtitles as Record<string, string>);
 export const SOURCES: Source[] = normalizeSources(rawSources);
 
 /** True when the bundled content is the dev-only fixture, not real workouts. */

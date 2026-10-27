@@ -42,6 +42,10 @@ await page.screenshot({ path: path.join(out, '04b-detail-full.png'), fullPage: t
 await page.getByRole('button', { name: /Start/ }).click();
 await page.waitForSelector('.run');
 await shot('05-run-reps-step');
+// Same prompt the hardware back button opens (X button used here).
+await page.getByRole('button', { name: /exit|close|✕|×/i }).first().click();
+await shot('05b-run-exit-confirm');
+await page.getByRole('button', { name: /keep going/i }).click();
 await page.getByRole('button', { name: /Next/ }).click();
 await page.waitForSelector('.clock');
 await page.waitForTimeout(1300);

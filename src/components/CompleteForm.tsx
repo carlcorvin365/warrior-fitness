@@ -3,7 +3,7 @@ import { addLogEntry } from '../lib/storage';
 import type { Workout } from '../types';
 import { go } from '../router';
 
-export function CompleteForm({ workout, onCancel }: { workout: Workout; onCancel?: () => void }) {
+export function CompleteForm({ workout, onCancel, onSaved }: { workout: Workout; onCancel?: () => void; onSaved?: () => void }) {
   const [note, setNote] = useState('');
   const [saved, setSaved] = useState(false);
 
@@ -24,6 +24,7 @@ export function CompleteForm({ workout, onCancel }: { workout: Workout; onCancel
         e.preventDefault();
         addLogEntry({ workoutId: workout.id, workoutTitle: workout.title, note });
         setSaved(true);
+        onSaved?.();
       }}
     >
       <label htmlFor="note" className="label">Note (optional)</label>

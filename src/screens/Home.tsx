@@ -83,6 +83,7 @@ export function Home() {
             <li key={w.id} className="wcard">
               <a className="wcard__link" href={`#/workout/${encodeURIComponent(w.id)}`}>
                 <span className="wcard__title">{titleText(w.title)}</span>
+                {w.subtitle && <span className="wcard__sub">{w.subtitle}</span>}
                 <span className="wcard__meta">
                   <span className="tag">{w.category}</span>
                   <span>{durationLabel(w)}</span>

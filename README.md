@@ -70,4 +70,5 @@ Release signing / Play upload are intentionally not set up; they need the owner'
 ## Notes
 - Screen stays awake in Start mode via the Web Wake Lock API; vibration + a 3-tone beep fire when a timer ends.
   These are untested on a real device so far, check them on the phone.
-- Android's back button during Start mode leaves the workout without saving progress (the X button asks first).
+- Android back button: in Start mode it asks before leaving (same prompt as the X button; back again = keep going). From detail/history/about it goes Home; from Home it exits. Logic: `src/lib/backButton.ts`.
+- Workout 1-6 cards show a source-derived subtitle (Playbook page + section/purpose wording) from `src/data/subtitles.json`; it survives `sync-content`. Untested on a physical device/emulator.

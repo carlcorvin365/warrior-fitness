@@ -30,6 +30,7 @@ export function WorkoutDetail({ id }: { id: string }) {
       </header>
       <DevBanner />
 
+      {w.subtitle && <p className="subtitle">{w.subtitle}</p>}
       <p className="wcard__meta">
         <span className="tag">{w.category}</span>
         <span>{durationLabel(w)}</span>

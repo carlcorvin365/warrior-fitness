@@ -44,7 +44,7 @@ Sources schema: `[{ id, title, publisher?, url?, retrieved?, notes? }]`. Then re
 Edit `src/config.ts`, then `npx cap sync android`. The package id is also baked into the Android project
 (`android/app/build.gradle` `namespace`/`applicationId`, Java folder); for a different id, delete `android/` and run
 `npx cap add android`, then re-apply: SDK 36 in `android/variables.gradle`, AGP 8.9.1 in `android/build.gradle`,
-remove the INTERNET permission / add VIBRATE in `AndroidManifest.xml`, `npm run`-run `node scripts/make-icons.mjs`.
+remove the INTERNET permission / add VIBRATE in `AndroidManifest.xml`, run `node scripts/make-icons.mjs`.
 
 ## Build the debug APK
 Needs JDK 21 and the Android SDK (platform `android-36`, build-tools `36.0.0`, platform-tools).

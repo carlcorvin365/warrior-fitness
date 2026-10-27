@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Warrior Fitness</string>
+    <string name="title_activity_main">Warrior Fitness</string>
+    <string name="package_name">com.carlcorvin.warriorfitness</string>
+    <string name="custom_url_scheme">com.carlcorvin.warriorfitness</string>
+</resources>

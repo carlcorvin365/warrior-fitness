@@ -1,0 +1,32 @@
+{
+  "name": "warrior-fitness-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 8790",
+    "test": "vitest run",
+    "sync-content": "node scripts/sync-content.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "apk": "npm run build && npx cap sync android && cd android && ./gradlew assembleDebug && mkdir -p ../dist-apk && cp app/build/outputs/apk/debug/app-debug.apk ../dist-apk/warrior-fitness-debug.apk"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.9",
+    "@capacitor/core": "^7.6.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.9",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "playwright-core": "^1.49.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

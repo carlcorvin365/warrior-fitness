@@ -1,0 +1,2468 @@
+[
+ {
+  "id": "A1-warmup",
+  "title": "12-Week Program: Dynamic Warm-Up/Movement Prep",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "1. World's Greatest Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "2. Glute Bridge",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "3. Bird Dog",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "4. Arm Circles",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "5. Air Squats",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "6. Single Leg RDL",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "7. Jumping Jacks",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "8. High Knees",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "9. Butt Kicks",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source heading: 'Dynamic Warm-Up/Movement Prep: 5-10 min (5-10 total reps / hold for 5 sec)'. Duration printed as a 5-10 min range, so durationMinutes is null."
+ },
+ {
+  "id": "A1-cooldown",
+  "title": "12-Week Program: Cool-Down/Recovery/Mobility",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Hamstring Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Chest Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Figure 4 Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "World's Greatest Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Frog Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hip Flexor Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "90/90 Stretch",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source heading: 'Cool-Down/Recovery/Mobility: 5-10 minutes (hold each stretch for 15-30 sec)'. Hold time is stated for the whole list as a 15-30 sec range, so per-step durationSeconds is null."
+ },
+ {
+  "id": "A1-L1-circuit",
+  "title": "12-Week Bodyweight Program, Level 1 (Weeks 1-3): Circuit",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats — W 15 s: R 15 s",
+    "durationSeconds": 15,
+    "reps": null
+   },
+   {
+    "text": "Push-Ups — W 15 s: R 15 s",
+    "durationSeconds": 15,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank — W 15 s: R 15 s",
+    "durationSeconds": 15,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge — W 15 s: R 15 s",
+    "durationSeconds": 15,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source instructions: 'Complete the bodyweight exercises as a circuit following the work (W) to rest (R) ratios for 2-4 rounds. The conditioning exercise is completed after the strength exercise or as a separate training session.' Source says 'Physical Training: 30-40 minutes' (range). Pair with A1-warmup before and A1-cooldown after; aerobic option: A1-L1-aerobic. Exercise focus codes in source: LE Lower Extremity; UE Upper Extremity; ULE Upper/Lower Extremity; C/LE Core/Lower Extremity; C/ULE Core/Upper Lower Extremity; CRF Cardiorespiratory Fitness."
+ },
+ {
+  "id": "A1-L2-circuit",
+  "title": "12-Week Bodyweight Program, Level 2 (Weeks 4-7): Circuit",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Push-Ups — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Side Hops — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Sit-Ups — W 20 s: R: 15 s",
+    "durationSeconds": 20,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source instructions: 'Complete the bodyweight exercises as a circuit following the work (W) to rest (R) ratios for 2-4 rounds. The conditioning exercise is completed after the strength exercise or as a separate training session.' Source says 'Physical Training: 30-40 minutes' (range). Pair with A1-warmup before and A1-cooldown after; aerobic option: A1-L2-aerobic. Exercise focus codes in source: LE Lower Extremity; UE Upper Extremity; ULE Upper/Lower Extremity; C/LE Core/Lower Extremity; C/ULE Core/Upper Lower Extremity; CRF Cardiorespiratory Fitness."
+ },
+ {
+  "id": "A1-L3-circuit",
+  "title": "12-Week Bodyweight Program, Level 3 (Weeks 8-12): Circuit",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Push-Ups — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Side Hops — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Sit-Ups — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Walkouts — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Reverse Lunge — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "HR Push-Ups — W 30 s: R: 20 s",
+    "durationSeconds": 30,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source instructions: 'Complete the bodyweight exercises as a circuit following the work (W) to rest (R) ratios for 2-4 rounds. The conditioning exercise is completed after the strength exercise or as a separate training session.' Source says 'Physical Training: 30-40 minutes' (range). Pair with A1-warmup before and A1-cooldown after; aerobic option: A1-L3-aerobic. Exercise focus codes in source: LE Lower Extremity; UE Upper Extremity; ULE Upper/Lower Extremity; C/LE Core/Lower Extremity; C/ULE Core/Upper Lower Extremity; CRF Cardiorespiratory Fitness."
+ },
+ {
+  "id": "A1-L1-aerobic",
+  "title": "12-Week Bodyweight Program, Level 1: Aerobic Conditioning (choose 1 option per session)",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Run 15 s Walk 45 s for 15 min",
+    "durationSeconds": 900,
+    "reps": null
+   },
+   {
+    "text": "Run 1.0 mile",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source heading: 'Aerobic Conditioning (choose 1 CRF option per training session)'. Options marked X for this level in the source table. durationSeconds 900 = the stated '15 min'."
+ },
+ {
+  "id": "A1-L2-aerobic",
+  "title": "12-Week Bodyweight Program, Level 2: Aerobic Conditioning (choose 1 option per session)",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Run 15 s Walk 45 s for 15 min",
+    "durationSeconds": 900,
+    "reps": null
+   },
+   {
+    "text": "Run 1.0 mile",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Run 1.5 miles (track your time)",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source heading: 'Aerobic Conditioning (choose 1 CRF option per training session)'. Options marked X for this level in the source table. durationSeconds 900 = the stated '15 min'."
+ },
+ {
+  "id": "A1-L3-aerobic",
+  "title": "12-Week Bodyweight Program, Level 3: Aerobic Conditioning (choose 1 option per session)",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Run 1.5 miles (track your time)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Run 2.0 miles (track your time)",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A1 (PDF p.31)",
+  "notes": "Source heading: 'Aerobic Conditioning (choose 1 CRF option per training session)'. Options marked X for this level in the source table. durationSeconds 900 = the stated '15 min'."
+ },
+ {
+  "id": "A2-warmup",
+  "title": "Adaptive Exercise Program: Dynamic Warm-Up/Movement Prep (10 min)",
+  "category": "Warm-up",
+  "durationMinutes": 10,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "1) Calf Raise / Dorsi-Flex",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "2) Arm Rotations (small to large)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "3) 4-Way Neck Series",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "4) Walk-Outs",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "5) World's Greatest Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "6) Glute Bridge",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "7) Bird Dog",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "8) Air Squats",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "9) Reverse Lunge & Twist",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "10) Single Leg Romanian Dead Lift (RDL)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "11) Alternating Lateral Lunge",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "12) Jumping Jacks",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "13) Butt Kicks",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "14) Vertical / Side Hops",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2-A4 (PDF p.32-34)",
+  "notes": "Source heading: 'Dynamic Warm-Up/Movement Prep (10 min), 10 total reps or 10 yards each drill'. Same 14 drills printed on the Bodyweight, Metabolic Interval and Hybrid day pages (item 10 is worded '1 Leg RDL' / '1 Leg Romanian Deadlift' on the other pages)."
+ },
+ {
+  "id": "A2-cooldown",
+  "title": "Adaptive Exercise Program: Recovery / Mobility (all x 20 – 30 sec hold)",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Hamstring Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Chest Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "90 / 90 Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Frog Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Figure 4 Stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hip Flexor Stretch",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2-A4 (PDF p.32-34)",
+  "notes": "Printed identically on all three adaptive-program day pages. Hold time stated as a 20-30 sec range, so per-step durationSeconds is null. Source also lists 'Initial Cool Down: 3-5 min walk'."
+ },
+ {
+  "id": "A2-bodyweight-L1",
+  "title": "Adaptive Exercise Program, Bodyweight Day, Level 1",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats x 8-12 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge x 8-12 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Push-ups x 8-12 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Inverted Row x 8-12 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hollow Body Rock x :15-:20",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Side Planks x :15-:20 ea",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2 (PDF p.32)",
+  "notes": "Source: 'Level 1: Complete 2-3 rounds of the strength training circuit with members moving at their own pace.' Pair with A2-warmup, A2-bodyweight-aerobic, A2-cooldown. Side Planks Level 3 is printed as 'x 15-20 reps' in the source. Rep ranges are printed as ranges, so reps is null."
+ },
+ {
+  "id": "A2-bodyweight-L2",
+  "title": "Adaptive Exercise Program, Bodyweight Day, Level 2",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Push-ups x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Inverted Row x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hollow Body Rock x :25-:30",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Side Planks x :25-:30",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "HR Push-ups x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Split Squats x 10-15 reps",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2 (PDF p.32)",
+  "notes": "Source: 'Level 2: Complete 2-3 rounds of the strength training circuit with members moving at their own pace.' Pair with A2-warmup, A2-bodyweight-aerobic, A2-cooldown. Side Planks Level 3 is printed as 'x 15-20 reps' in the source. Rep ranges are printed as ranges, so reps is null."
+ },
+ {
+  "id": "A2-bodyweight-L3",
+  "title": "Adaptive Exercise Program, Bodyweight Day, Level 3",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Glute Bridge x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Push-ups x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Inverted Row x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Side Planks x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "HR Push-ups x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Cross Leg Reverse Crunch x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Reverse Lunge x 15-20 reps",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2 (PDF p.32)",
+  "notes": "Source: 'Level 3: Complete 3-4 rounds of the strength training circuit with members moving at their own pace.' Pair with A2-warmup, A2-bodyweight-aerobic, A2-cooldown. Side Planks Level 3 is printed as 'x 15-20 reps' in the source. Rep ranges are printed as ranges, so reps is null."
+ },
+ {
+  "id": "A2-bodyweight-aerobic",
+  "title": "Adaptive Exercise Program, Bodyweight Day: Aerobic Conditioning",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Weeks 1 & 2: 7 x 2 min jog / 1 min walk @ easy, conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 3 & 4: 5 x 4 min jog / 2 min walk @ easy, conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 5 & 6: 5 x 6 min jog / 2 min walk @ medium, slightly stressed conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 7 -9: 4x1:00 on (medium pace) / 1:00 off followed by 4x1:00 on (easy pace) / 1:00 off followed by 4 x 1:00 on (hard) / 1:00 off (12 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 10 & 11: 4 x 1:15 on (medium pace) / 1:00 off followed by 4 x 1:15 on (easy pace) / 1:00 off followed by 4 x 1:15 on (hard) / 1:00 off (12 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 12: 2 x 1:15 on (medium pace) / 1:00 off followed by 2 x 1:15 on (easy pace) / 1:00 off followed by 2 x 1:15 on (hard) / 1:00 off (6 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Initial Cool Down: 3-5 min walk",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "*Low Impact Modification: Perform the same times & intensities on low impact cardio equipment*",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A2 (PDF p.32)",
+  "notes": "Steps are the per-week prescriptions printed in the source."
+ },
+ {
+  "id": "A3-interval-L1",
+  "title": "Adaptive Exercise Program, Metabolic Interval Day, Level 1",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Air Squats — 20 sec on / 40 sec off each movement",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Frog Jumps — 20 sec on / 40 sec off each movement",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Push-ups — 20 sec on / 40 sec off each movement",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank — 20 sec on / 40 sec off each movement",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "Run In Place — 20 sec on / 40 sec off each movement",
+    "durationSeconds": 20,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A3 (PDF p.33)",
+  "notes": "Source: 'Level 1: Complete 3-4 rounds of the interval circuit with members moving at a high pace with good form.' and '*Rest 2 minutes between each complete round*'. Movement list for this level read from the merged cells of the source table (verified on page image). Pair with A2-warmup, A3-interval-aerobic, A2-cooldown."
+ },
+ {
+  "id": "A3-interval-L2",
+  "title": "Adaptive Exercise Program, Metabolic Interval Day, Level 2",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Frog Jumps — 25 sec on / 35 sec off each movement",
+    "durationSeconds": 25,
+    "reps": null
+   },
+   {
+    "text": "Push-ups — 25 sec on / 35 sec off each movement",
+    "durationSeconds": 25,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank — 25 sec on / 35 sec off each movement",
+    "durationSeconds": 25,
+    "reps": null
+   },
+   {
+    "text": "Run In Place — 25 sec on / 35 sec off each movement",
+    "durationSeconds": 25,
+    "reps": null
+   },
+   {
+    "text": "Reverse Lunge — 25 sec on / 35 sec off each movement",
+    "durationSeconds": 25,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A3 (PDF p.33)",
+  "notes": "Source: 'Level 2: Complete 4-5 rounds of the interval circuit with members moving at a high pace with good form.' and '*Rest 2 minutes between each complete round*'. Movement list for this level read from the merged cells of the source table (verified on page image). Pair with A2-warmup, A3-interval-aerobic, A2-cooldown."
+ },
+ {
+  "id": "A3-interval-L3",
+  "title": "Adaptive Exercise Program, Metabolic Interval Day, Level 3",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Run In Place — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Reverse Lunge — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Side Hops — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "HR Push-ups — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Cross Leg Reverse Crunch — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Side Plank — 30 sec on / 30 sec off each movement",
+    "durationSeconds": 30,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A3 (PDF p.33)",
+  "notes": "Source: 'Level 3: Complete 4-5 rounds of the interval circuit with members moving at a high pace with good form.' and '*Rest 2 minutes between each complete round*'. Movement list for this level read from the merged cells of the source table (verified on page image). Pair with A2-warmup, A3-interval-aerobic, A2-cooldown."
+ },
+ {
+  "id": "A3-interval-aerobic",
+  "title": "Adaptive Exercise Program, Metabolic Interval Day: Aerobic Conditioning",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Weeks 1 & 2: 12 x 30 sec Run/Jog (medium-hard pace) / 1:00 walk",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 3 & 4: 12 x 45 sec Run/Jog (medium-hard pace) / 1:00 walk",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 5 & 6: 4x1:00 on (medium pace) / 1:00 off followed by 4x1:00 on (easy pace) / 1:00 off followed by 4 x 1:00 on (hard) / 1:00 off (12 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 7: Steady state run for 20:00 @ medium, slightly stressed conversation pace",
+    "durationSeconds": 1200,
+    "reps": null
+   },
+   {
+    "text": "Week 8: Steady state run for 24:00 @ medium, slightly stressed conversation pace",
+    "durationSeconds": 1440,
+    "reps": null
+   },
+   {
+    "text": "Week 9: Steady state run for 28:00 @ medium, slightly stressed conversation pace",
+    "durationSeconds": 1680,
+    "reps": null
+   },
+   {
+    "text": "Weeks 10 & 11: Steady state run for 32:00 @ medium, slightly stressed conversation pace",
+    "durationSeconds": 1920,
+    "reps": null
+   },
+   {
+    "text": "Week 12: Steady state run for 25:00 @ easy, conversation pace",
+    "durationSeconds": 1500,
+    "reps": null
+   },
+   {
+    "text": "Initial Cool Down: 3-5 min walk",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "*Low Impact Modification: Perform the same times & intensities on low impact cardio equipment*",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A3 (PDF p.33)",
+  "notes": null
+ },
+ {
+  "id": "A4-hybrid-L1",
+  "title": "Adaptive Exercise Program, Hybrid Day, Level 1",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [
+   "Dumbbells",
+   "TRX"
+  ],
+  "steps": [
+   {
+    "text": "Push-up Pyramid (1-10-1)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Goblet Squat 3x10",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "RKC Forearm Plank 3x 20",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Seated DB Shoulder Press 3x10",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "DB Alternating Lunge 3x8ea",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Cross Leg Rev Crunch 3x20",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "TRX Row 3x10",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Sit-ups 3x20",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A4 (PDF p.34)",
+  "notes": "Source: 'Level 1: Complete 2-3 rounds of the strength training circuit with members moving at their own pace.' Exercise order is the printed table order for this level. Pair with A2-warmup, A4-hybrid-aerobic, A2-cooldown. Equipment inferred from abbreviations in the step text (DB, TRX, Pull-ups); the source states no equipment list for this page."
+ },
+ {
+  "id": "A4-hybrid-L2",
+  "title": "Adaptive Exercise Program, Hybrid Day, Level 2",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [
+   "Dumbbells",
+   "Pull-up bar"
+  ],
+  "steps": [
+   {
+    "text": "Push-up Pyramid (1-12-1)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Goblet Squat 3x12",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Cross Leg Rev Crunch 3x30",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "DB Chest Press 3x12",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "DB Walking Lunge 3x12ea",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Forearm Plank 3x max hold",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Pull-ups 3x 3-6",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Sit-ups 3x30",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A4 (PDF p.34)",
+  "notes": "Source: 'Level 2: Complete 2-3 rounds of the strength training circuit with members moving at their own pace.' Exercise order is the printed table order for this level. Pair with A2-warmup, A4-hybrid-aerobic, A2-cooldown. Equipment inferred from abbreviations in the step text (DB, TRX, Pull-ups); the source states no equipment list for this page."
+ },
+ {
+  "id": "A4-hybrid-L3",
+  "title": "Adaptive Exercise Program, Hybrid Day, Level 3",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [
+   "Dumbbells",
+   "Pull-up bar"
+  ],
+  "steps": [
+   {
+    "text": "Push-up Pyramid (1-14-1)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "1 ½ Goblet Squat 3x12",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "1 Arm Forearm Plank",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "DB Chest Press (3 sec negative) 3x12",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Goblet Alt. Drop Lunge 3x12ea",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hollow Body Rock 3x12",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Pull-ups 3x 5-8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Sit-ups 3x40",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A4 (PDF p.34)",
+  "notes": "Source: 'Level 3: Complete 3-4 rounds of the strength training circuit with members moving at their own pace.' Exercise order is the printed table order for this level. Pair with A2-warmup, A4-hybrid-aerobic, A2-cooldown. Equipment inferred from abbreviations in the step text (DB, TRX, Pull-ups); the source states no equipment list for this page."
+ },
+ {
+  "id": "A4-hybrid-aerobic",
+  "title": "Adaptive Exercise Program, Hybrid Day: Aerobic Conditioning",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Weeks 1 & 2: 7 x 2 min jog / 1 min walk @ easy, conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 3 & 4: 5 x 4 min jog / 2 min walk @ easy, conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 5 & 6: 5 x 6 min jog / 2 min walk @ medium, slightly stressed conversation pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 7 -9: 4x1:00 on (medium pace) / 1:00 off followed by 4x1:00 on (easy pace) / 1:00 off followed by 4 x 1:00 on (hard) / 1:00 of (12 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Weeks 10 & 11: 4 x 1:15 on (medium pace) / 1:00 off followed by 4 x 1:15 on (easy pace) / 1:00 off followed by 4 x 1:15 on (hard) / 1:00 off (12 sets in total)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 12: Mock 2-mile run test or 20m HAMR test",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Initial Cool Down: 3-5 min walk",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "*Low Impact Modification: Perform the same times & intensities on low impact cardio equipment*",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A4 (PDF p.34)",
+  "notes": "Source typo preserved: 'Weeks 7 -9 ... 1:00 of (12 sets in total)'."
+ },
+ {
+  "id": "A5-level-I",
+  "title": "Sample 8 Week Physical Conditioning Program: Level I (walking)",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Week 1 Day 1: Walk 20 min",
+    "durationSeconds": 1200,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 2: Walk 22 min",
+    "durationSeconds": 1320,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 3: Walk 24 min",
+    "durationSeconds": 1440,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 1: Walk 26 min",
+    "durationSeconds": 1560,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 2: Walk 28 min",
+    "durationSeconds": 1680,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 3: Walk 30 min",
+    "durationSeconds": 1800,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A5 (PDF p.35)",
+  "notes": "Source: 'Level I – Ideal for Airman returning to running after being off for 8+ weeks. Start the program by building up to 30 minutes of non-stop walking, then progress to level II'."
+ },
+ {
+  "id": "A5-level-II",
+  "title": "Sample 8 Week Physical Conditioning Program: Level II (walk/run)",
+  "category": "Test prep",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Week 1 Day 1: Walk 5 min/Run 1 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 1 Day 2: Walk 5 min/Run 1 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 1 Day 3: Walk 5 min/Run 1 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 2 Day 1: Walk 4 min/Run 2 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 2 Day 2: Walk 4 min/Run 2 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 2 Day 3: Walk 4 min/Run 2 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 3 Day 1: Walk 3 min/Run 3 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 3 Day 2: Walk 3 min/Run 3 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 3 Day 3: Walk 3 min/Run 3 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 4 Day 1: Walk 2 min/Run 4 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 4 Day 2: Walk 2 min/Run 4 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 4 Day 3: Walk 2 min/Run 4 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 5 Day 1: Walk 1 min/Run 5 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 5 Day 2: Walk 1 min/Run 5 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 5 Day 3: Walk 1 min/Run 5 min Repeat x 5",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Week 6 Day 1: Walk 1 min/Run 8 min Repeat x 3",
+    "durationSeconds": null,
+    "reps": 3
+   },
+   {
+    "text": "Week 6 Day 2: Walk 1 min/Run 8 min Repeat x 3",
+    "durationSeconds": null,
+    "reps": 3
+   },
+   {
+    "text": "Week 6 Day 3: Walk 1 min/Run 8 min Repeat x 3",
+    "durationSeconds": null,
+    "reps": 3
+   },
+   {
+    "text": "Week 7 Day 1: Walk 1 min/Run 10 min Repeat x 2",
+    "durationSeconds": null,
+    "reps": 2
+   },
+   {
+    "text": "Week 7 Day 2: Walk 1 min/Run 10 min Repeat x 2",
+    "durationSeconds": null,
+    "reps": 2
+   },
+   {
+    "text": "Week 7 Day 3: Walk 1 min/Run 10 min Repeat x 2",
+    "durationSeconds": null,
+    "reps": 2
+   },
+   {
+    "text": "Week 8 Day 1: Walk 1 min/ Run 15 min at PFA Pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 8 Day 2: Walk 1 min/ Run 17 min Must be at a light/moderate pace",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 8 Day 3: Walk 1 min/ Run mock PFA 2-mile",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A5 (PDF p.35)",
+  "notes": "Source: 'Level II – For Airmen/ returning to running after being off 4+ weeks. Gradually add short intervals of running between longer intervals of walking'. 'reps' = the printed 'Repeat x N' count. Source footer: 'Ready to return to strength and conditioning program, as able/indicated.'"
+ },
+ {
+  "id": "A6-couch-to-5k",
+  "title": "Couch to 5K Program (10 weeks, 3 days per week)",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Week 1 Day 1: Warmup – Walk 1 Lap; Alternate jog/walk every 100m for 1 mile; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 2: Warmup – Walk 1 Lap; Alternate jog/walk every 200m for 1 mile; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 3: Warmup – Walk 1 Lap; Alternate jog/walk every 200m for 1 mile; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 1: Warmup – Walk 1 Lap; 200m Run/200m Walk; 300m Run/300m Walk; 200m Run/200m Walk; 300m Run/300m Walk; 200m Run/200m Walk; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 2: Warmup – Walk 1 Lap; 300m Run/300m Walk; 300m Run/300m Walk; 400m Run/400m Walk; 200m Run/200m Walk; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 3: Warmup – Walk 1 Lap; 400m Run/400m Walk; 200m Run/200m Walk; 400m Run/400m Walk; 200m Run/200m Walk; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 1: Warmup – Walk 1 Lap; 400m Run/200m Walk; 400m Run/200m Walk; 400m Run/200m Walk; 400m Run/200m Walk; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 2: Warmup – Walk 1 Lap; 600m Run/300m Walk; 600m Run/300m Walk; 600m Run/300m Walk; Push for a 2:30 min/lap pace; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 3: Warmup – Walk 1 Lap; 800m Run/400m Walk; 800m Run/400m Walk; Push for a 2:30 min/lap pace; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 1: Warmup – Walk 1 Lap; 800m Jog/400m Walk; 800m Jog/400m Walk; 800m Jog; Push for a 2:30 min/lap pace; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 2: Warmup – Walk 1 Lap; 1200m Jog/800m Walk; 1200m Jog; Push for a 2:30 min/lap pace; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 3: Warmup – Walk 1 Lap; 2-mile jog, no walking; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 1: Warmup – Walk 1 Lap; 800m Jog/400m Walk; 800m Jog/400m Walk; 800m Jog; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 2: Warmup – Walk 1 Lap; 1200m Jog/800m Walk; 400m Jog; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 3: Warmup – Walk 1 Lap; 2-mile (3200m) jog, no walking; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 1: Warmup – Walk 1 Lap; 800m Jog/400m Walk; 400m Jog/400m Walk; 800m Jog; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 2: Warmup – Walk 1 Lap; 1600m Jog/400m Walk; 1600m Jog; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 3: Warmup – Walk 1 Lap; 2.25-mile (3600m) jog, no walking; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 7 Day 1: Warmup – Walk 1 Lap; 2.5-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 7 Day 2: Warmup – Walk 1 Lap; 2.5-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 7 Day 3: Warmup – Walk 1 Lap; 2.5-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 8 Day 1: Warmup – Walk 1 Lap; 2.75-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 8 Day 2: Warmup – Walk 1 Lap; 2.75-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 8 Day 3: Warmup – Walk 1 Lap; 2.75-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 9 Day 1: Warmup – Walk 1 Lap; 3-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 9 Day 2: Warmup – Walk 1 Lap; 3-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 9 Day 3: Warmup – Walk 1 Lap; 3-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 10 Day 1: Warmup – Walk 1 Lap; 3.25-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 10 Day 2: Warmup – Walk 1 Lap; 3.25-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 10 Day 3: Warmup – Walk 1 Lap; 3.25-mile jog, no walking, vary PACE as needed; Cooldown – Walk 1 Lap",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A6 (PDF p.36)",
+  "notes": "Each step is one day cell of the source table (Week x Day y); the cell's separate lines are joined with '; '. All cells checked against the rendered page image."
+ },
+ {
+  "id": "A7-workout1-warmup",
+  "title": "Workout 1: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Walking Knee Hugs x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Straight leg kicks (Frankensteins) x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Heel to Toe walks x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Lateral shuffle x 20 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High knees x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Butt kicks x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Forward Pogo hops x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Progressive striders (progressively get faster) 2 x 40 yds",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A7 (PDF p.37)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A7-workout1",
+  "title": "Workout 1",
+  "category": "Run",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Endurance — Option: 1 x 800m; Pace ~10 seconds less than 2-mile goal pace; Intensity 7/10 RPE; Rest 1:2",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "or 2 x 400m; Pace ~5-10 seconds less than 2-mile goal pace; Intensity 60-70% of HR max for untrained and 70-80% HR max for trained; Rest 1:2 (as printed, rest ratio shared with 800m/400m rows)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "or 4 x 200m; Pace =/>5 seconds less than 2-mile goal pace; Intensity as above; Rest 1:3",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A7 (PDF p.37)",
+  "notes": "Source purpose statement: 'The purpose of this session is to train at higher, sustained intensity for the 2-mile run.'. Source Notes (verbatim): 'Groups: Recommend splitting into pacing groups pending number of participants. For example, Group A runs 2-mi <16:00; Group B 16:00-18:00; Group C >18:00.' 'Pace: For example, if your goal is to run 2-mi in 16min., you would run 2min. per lap (400m) and 4 min. per 2 laps (800m). So, your goal for this workout session would be to complete 1 lap in 1:50- 1:55min and 2 laps in 3:50min.' 'Rest: 1:2 rest means your rest is double the amount of time it took you to complete the exercise. For example, if you ran a lap in 2 mins, then you would take 4 minutes of rest.' The three Endurance rows are alternative ways to do the session; the source table's merged 'or' cell sits between rows 1 and 2."
+ },
+ {
+  "id": "A7-workout1-cooldown",
+  "title": "Workout 1: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Walk 1 lap",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Quad stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Standing Hamstring stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Standing calf stretch",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Kneeling Hip Flexor Stretch",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A7 (PDF p.37)",
+  "notes": null
+ },
+ {
+  "id": "A8-workout2-warmup",
+  "title": "Workout 2: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "World’s Greatest 2 x 8 each",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Inchworms 2x8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "90/90 hip switch 2 x 12 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Knee hug to lunge x 10 yd + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Straight leg kicks x 10 yd + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Quad pulls x 10 yd + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High knees x 10 yd + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Butt kicks x 10 yd + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Pogo hops fwd / back x 10 yd fwd down and 10 yd back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Striders / Run x 20 yd down and 20 yd back",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A8 (PDF p.38)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A8-workout2",
+  "title": "Workout 2",
+  "category": "Strength",
+  "durationMinutes": null,
+  "equipment": [
+   "Dumbbells",
+   "Kettlebell",
+   "Medicine ball",
+   "Barbell",
+   "Sled or weight plate"
+  ],
+  "steps": [
+   {
+    "text": "Block A (3x): DB Thrusters — 10 reps — Choose a wt. light enough that you can be explosive",
+    "durationSeconds": null,
+    "reps": 10
+   },
+   {
+    "text": "Block A (3x): OH weighted hamstring walk outs — 5 total — Take 4 steps out then in for each rep",
+    "durationSeconds": null,
+    "reps": 5
+   },
+   {
+    "text": "Block A (3x): Rotational MB throws — 10 each — Perform 20 Russian twists if wall or MB is unavailable",
+    "durationSeconds": null,
+    "reps": 10
+   },
+   {
+    "text": "Block A (3x): Suitcase carry — x 10 yd each — Avoid letting KB rest or touch your hip/thighs",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Block B (3x): KB Swings — 15 — Hinge at hips",
+    "durationSeconds": null,
+    "reps": 15
+   },
+   {
+    "text": "Block B (3x): DB chest press — 10 — Can use BB or DB on bench or ground",
+    "durationSeconds": null,
+    "reps": 10
+   },
+   {
+    "text": "Block B (3x): Renegade row — 12 total — No push-up in between. Avoid rocking hips",
+    "durationSeconds": null,
+    "reps": 12
+   },
+   {
+    "text": "Block B (3x): Sled push or plate push — x 20 yd",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A8 (PDF p.38)",
+  "notes": "Source purpose statement: 'The purpose of this session is to target all major muscle groups for a full body weight training workout. This session includes explosive movements to improve power.'. Source Notes: 'Split up into 2 groups. One group completes Block A and the other completes Block B. After group completes assigned block, they will switch to other block. For each block, complete one set of each exercise, then repeat second set starting back at first exercise.' Abbrev: BB = barbell ; DB = dumbbell ; KB = kettlebell ; MB = Medicine Ball ; OH = overhead. Source table shows 3x sets per block (the extra '2nd set' sentence is as printed). Equipment from the abbreviations and exercise names (sled/plate push, wall or MB)."
+ },
+ {
+  "id": "A8-workout2-cooldown",
+  "title": "Workout 2: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Standing hamstring stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Standing quad stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Chest opener stretch — Hold ~20sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Supine piriformis stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Child’s pose — Hold 20sec",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A8 (PDF p.38)",
+  "notes": null
+ },
+ {
+  "id": "A9-workout3-warmup",
+  "title": "Workout 3: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Scorpions 2 x 10 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "90/90 hip switch 2 x 10 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "T-spine book opener 2 x 6 each",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Inchworms 2x8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Full range of motion arm circles 2 x 10 fwd / 10 reverse",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Leg swings 2 x 10 each",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A9 (PDF p.39)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A9-workout3",
+  "title": "Workout 3",
+  "category": "Strength",
+  "durationMinutes": null,
+  "equipment": [
+   "Power rack",
+   "Barbell",
+   "Dumbbells",
+   "Adjustable bench"
+  ],
+  "steps": [
+   {
+    "text": "A1 BB Squat (Front/Back/Box) — 3 sets — 10, 8, 8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "A2 Pull-ups* — 3 sets — 60% of max reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "A3 Deadbugs — 3 sets — 10 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "B1 BB RDL — 3 sets — 10, 8, 8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "B2 DB half kneeling shoulder press — 3 sets — 8 each",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "B3 Farmer’s Carry — 3 sets — x 20 yd.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "C1 DB Incline bench press — 3 sets — 10, 8, 8",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "C2 Stationary weighted lunges — 3 sets — 8 each",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "C3 Bear stance plank taps — 3 sets — 20 total",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A9 (PDF p.39)",
+  "notes": "Source purpose statement: 'The purpose of this session is to target all major muscle groups for a full body weight training workout. The goal is to increase muscle mass and improve strength. This workout requires a power rack, dumbbells, and adjustable bench.'. Source intensity note (B1-B3 rows): 'Choose a weight that you are unable to easily complete 2-3 reps over listed reps. Difficulty should be about 7/10. Recommend increasing weight as reps decrease.' Notes: 'Perform one set of each exercise in the block, then repeat from beginning until each set is complete. After each set is complete for a block, move to the next block.' '*use assisted pull-up machine or bands if unable to complete body weight pull-up'. Equipment per the source's purpose statement (power rack, dumbbells, adjustable bench) plus abbreviation BB = barbell."
+ },
+ {
+  "id": "A9-workout3-cooldown",
+  "title": "Workout 3: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Standing hamstring stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Standing quad stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Chest opener stretch — Hold ~20sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Supine piriformis stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Child’s pose — Hold 20sec.",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A9 (PDF p.39)",
+  "notes": null
+ },
+ {
+  "id": "A10-workout4-warmup",
+  "title": "Workout 4: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Knee Hug + Lunge 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Quad Stretch + Single Leg RDL 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Lateral Lunge (alternate sides each rep) 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hamstring Scoop or Straight Leg Kick 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High Knees 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Butt Kicks 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Shuffle 25 yd each side",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Carioca 25 yd each side",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "50% Sprint + Backpedal back to original line 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "3 Quick Hard Strides + Backpedal back to original line 25 yd",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A10 (PDF p.40)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A10-workout4",
+  "title": "Workout 4",
+  "category": "Strength",
+  "durationMinutes": null,
+  "equipment": [
+   "Dumbbells",
+   "Barbell",
+   "TRX",
+   "Mini band",
+   "Stability ball",
+   "Lat pulldown machine",
+   "Cable rope"
+  ],
+  "steps": [
+   {
+    "text": "A1 Goblet Squat — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "A2 ½ Kneeling Hip Flexor Stretch — 2 sets — :20 each side — Intensity 7-8",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "A3 Mini Band Monster Walks — 2 sets — :20 each side — Intensity 7-8",
+    "durationSeconds": 20,
+    "reps": null
+   },
+   {
+    "text": "B1 Hand Release Push Ups — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "B2 Stability Ball Leg Curls — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "C1 TRX Rows or Barbell Inverted Row — 2 sets — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "C2 2 Dumbbell RDL — 2 sets — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "D1 Step Up to Hip Flexion — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "D2 Lat Pull Down — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "E1 Sit Up Variation for PT Test — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   },
+   {
+    "text": "E2 Rope Face Pull — 1 set — 20 reps — Intensity 7-8",
+    "durationSeconds": null,
+    "reps": 20
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A10 (PDF p.40)",
+  "notes": "Source purpose statement: 'The purpose of this session is to get exposure to movements and help develop a base (1x20 Method).'. Source section title: '“Hybrid” (Strength and Endurance work) – Work capacity day'. Note: 'Pick a weight that you can get 20 reps but can’t get many more after that.' Equipment inferred from exercise names (source has no equipment list for this page)."
+ },
+ {
+  "id": "A10-workout4-cooldown",
+  "title": "Workout 4: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "5 minutes on bike",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "90/90 Hip Flips — 10 Flips",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Child’s Pose (3 Way Stretch) — Hold :30 in each position",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A10 (PDF p.40)",
+  "notes": null
+ },
+ {
+  "id": "A11-workout5-warmup",
+  "title": "Workout 5: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "90/90 hip switch 10 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Swimmers prone scap reach 2x 8 total",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Single leg glute bridge 8 each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Knee hug to lunge x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Quad pull to reach x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Hamstring sweep x 10 yds + jog back",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High knees x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Butt kicks x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Pogo hops Fwd/Back x 10 yds each",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High Skips x 10 yds",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A11 (PDF p.41)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A11-workout5",
+  "title": "Workout 5",
+  "category": "Full body",
+  "durationMinutes": null,
+  "equipment": [
+   "Medicine ball",
+   "Dumbbells",
+   "Kettlebell"
+  ],
+  "steps": [
+   {
+    "text": "Station 1: MB Clean to Press — Can use DB if needed — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 2: Plank Taps — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 3: KB swings — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 4: DB Chest press on floor — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 5: Walking lunges — Add weight to increase difficulty. Use alt. reverse lunges if limited space — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 6: Alt. V-ups — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 7: Renegade rows — Add push-up in b/t to increase difficulty — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 8: Glute bridge with OH hold — Glute bridge marches to increase difficulty — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   },
+   {
+    "text": "Station 9: Flutter Kicks — 30 seconds on; 10 seconds off",
+    "durationSeconds": 30,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A11 (PDF p.41)",
+  "notes": "Source purpose statement: 'The purpose of this session is to build muscular strength and endurance. The minimal rest period keeps heart rate elevated to promote cardiovascular fitness. The work and rest periods can be adjusted according to physical ability of the group.'. Source: 'Stations: 30 seconds on; 10 seconds off each exercise x 3-4 rounds. 1 minute rest in between rounds. *adjust time on and off duration to increase or decrease intensity*'. Notes: 'Use 10 second rest to change stations. Suggested 1-2 people per exercise at one time. Add or subtract exercises pending number of people.' Abbrev: MB = Medicine ball; DB = Dumbbell; KB = kettlebell; OH = overhead; Alt. = alternating. 'Standing lside OH reach' typo preserved from the source."
+ },
+ {
+  "id": "A11-workout5-cooldown",
+  "title": "Workout 5: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Supine piriformis stretch — Hold ~20sec. each leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Child’s pose — Hold 20sec x 2",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Chest opener again wall/pole — Hold ~20sec. each arm",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Standing lside OH reach — 5 second reach with exhale x2 each way",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A11 (PDF p.41)",
+  "notes": null
+ },
+ {
+  "id": "A12-workout6-warmup",
+  "title": "Workout 6: Warmup",
+  "category": "Warm-up",
+  "durationMinutes": 15,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Slow Jog 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Butt Kicks 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "High Knees 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "“A” Skips 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Pike Plank Ankle Mobility 1 x 10 reps (Each Ankle)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Sumo Squat with Overhead Reach 1 x 10 reps",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Walking World’s Greatest/Spiderman 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Walking Lunge with Reach 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Walking Figure Four 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Touch Toe Walk 2 x 10 yards (10 down; 10 back)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Single Arm Alternating Backward Rotation 1 x 10 reps (Each Arm)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Single Arm Alternating Forward Rotation 1 x 10 reps (Each Arm)",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Bent Over Double Arm Swings 1 x 10 reps",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A12 (PDF p.42)",
+  "notes": "Warmup items printed with distance/rep text in the right-hand column; kept verbatim."
+ },
+ {
+  "id": "A12-workout6",
+  "title": "Workout 6",
+  "category": "Test prep",
+  "durationMinutes": null,
+  "equipment": [
+   "Pull-up bar (cool-down only)"
+  ],
+  "steps": [
+   {
+    "text": "500 Meter Run",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "21 Air Squats",
+    "durationSeconds": null,
+    "reps": 21
+   },
+   {
+    "text": "12 Hand Release Push-ups",
+    "durationSeconds": null,
+    "reps": 12
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A12 (PDF p.42)",
+  "notes": "Source purpose statement: 'The purpose of this session is to introduce Airmen to a benchmark workout that will screen, challenge and develop cardiorespiratory endurance, mobility, strength, flexibility, speed, coordination agility, balance and accuracy.'. Source section title: '“Hybrid”(Strength and Endurance Work) – 3 Rounds for Time of'. Notes: 'Perform the 500 meter run, 21 air squats, 12 hand release push-ups, this counts as one round, complete two more rounds for time. Time Goal is between 8 – 15 minutes. a. Under 8 minutes elite level of fitness b. 8 to 9 minutes high level of fitness c. 9 to 10 minutes high/moderate level of fitness d. 10 to 11 minutes moderate/low level of fitness e. 11 to 15 minutes low/sedentary level of fitness'. Source table also shows 'Sets 3' per row."
+ },
+ {
+  "id": "A12-workout6-cooldown",
+  "title": "Workout 6: Cooldown/Recovery",
+  "category": "Cool-down",
+  "durationMinutes": 15,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Posterior Hip Stretch: Lying Down Hamstring Right and Left Leg — 20 Second Hold Each Leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Posterior Hip Stretch: 90/90 Crossover Right and Left Leg — 20 Second Hold Each Leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Posterior Hip Stretch: Figure Four Right and Left Leg — 20 Second Hold Each Leg",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Anterior Hip/Ankle Stretches: Right and Left Lunge — 20 Seconds Hold Each Side",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Anterior Hip/Ankle: World’s Greatest/Spiderman — 5 Reps Right and Left Side",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Shoulders: Arms Behind Your Back/Fingers Interlocked; Hands Resting Against the Tailbone; Shoulders Rolled Back and Shoulder Blades Squeezed Together — 20 Second Hold",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Shoulders: Hang from Pull-up Bar — 20 Second Hold",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "A12 (PDF p.42)",
+  "notes": null
+ },
+ {
+  "id": "C1-hamr-improvement",
+  "title": "6-Week HAMR Improvement Program",
+  "category": "Test prep",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "Week 1 Day 1: A. 4x200m Rest 60 sec. B. 2x400m Rest 75 sec. C. 3x30m Sprints",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 2: A. 20 min Sustained Run B. 5x100m Strides C. 2x200m Sprints, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 1 Day 3: A. Test your HAMR B. 4x20m Sprints, Rest 30 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 1: A. 4x200m Rest 60 sec. B. 2x400m Rest 75 sec. C. 3x30m Sprints",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 2: A. 20 min Sustained Run B. 5x100m Sprint, Walk Back Recovery C. 2x200m Sprint, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 2 Day 3: A. Test Your HAMR B. 4x20m Sprints, Rest 30 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 1: A. 5x200m Rest 60 sec. B. 3x400m Rest 75 sec. C. 3x30m Sprints",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 2: A. 25min Sustained Run B. 6x100m Strides C. 3x200m Sprints, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 3 Day 3: A. Test Your HAMR B. 5x20m Sprints, Rest 30 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 1: A. 5x200m Sprints, Rest 60 sec. B. 3x400m Sprints, Rest 75 sec. C. 3x30m Sprints, Rest 30 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 2: A. 25 min Sustained Run B. 6x100m Strides, Walk Back Recovery C. 3x200m, Rest 60sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 4 Day 3: A. Test Your HAMR B. 5x20m Sprints, Rest 30 sec",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 1: A. 6x200m Rest 60 sec. B. 4x400m, Rest 75 sec. C. 3x30m Sprints, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 2: A. 30 min sustained run B. 8x100m, Walk Back Recovery C. 4x200m, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 5 Day 3: A. Test Your HAMR B. 6x 20m Sprints, Rest 30 sec",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 1: A. 6x200m Sprints, Rest 60 sec. B. 4x400m Sprints, Rest 75 sec. C. 3x30m Sprints, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 2: A. 30 min Sustained Run B. 8x100m Sprints, Walk Back Recovery C. 4x200m, Rest 60 sec.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "Week 6 Day 3: A. Test Your HAMR B. 6x20m Sprints, Rest 30 sec",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "C1 (PDF p.62)",
+  "notes": "Each step is one day cell of the source's Day x Week table; the cell's lettered lines (A., B., C.) are joined with spaces. Verified against rendered page image. 'Test your HAMR' = take the 20m HAMR test. Source does not state session duration or equipment."
+ },
+ {
+  "id": "H-warmups",
+  "title": "Appendix H: Warmups (10 dynamic warm-up movements)",
+  "category": "Warm-up",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "1. 2 Minute Jog (or jog in place) The purpose of the 2 minute jog is to slowly raise your heart rate, gradually oxygenate muscles and loosen up joints. The following dynamic stretches attempt to move the joints to their full range of motion and mimic movements that may be performed during the Human Performance workouts.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "2. Arm Rotations (1 arm at a time – forward 5x and backward 5x) Face forward with feet shoulder width apart. Raise your right arm and rotate forward to create as large a circle as possible for five 4-count repetitions forwards, then five 4-count repetition backwards. Movement should be slow and steady, avoid any popping or pain in the shoulders. This movement introduces blood flow to the shoulders, upper back, triceps, and bicep and even engages the core.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "3. Trunk Rotations (10x – 5x each direction) With feet shoulder width apart, extend your arms outward to your sides. With your fingers pointing towards the sky, rotate to the right while looking in the direction of the twist. Count 1 should be a twist to the rear and counts 2-4 should be held at the rear position. Do not use momentum to twist rapidly, the movement should be slow and deliberate. This movement activates the core, lower back and shoulders.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "4. Over the Fence (10x – 5x each direction) With feet shoulder width apart, hands resting on hips and core engaged, step laterally over an imaginary fence, one foot at a time. Step as high as possible for maximum range of motion and be sure to step wide as you perform outward each step. Do not rotate your body as you perform this movement. Perform ten 4-count repetitions, alternating both legs (5x in each direction). Your feet should never cross at any time. This movement targets the hips, lower body, pelvis and core. When done correctly it can improve hip mobility, increase balance and stabilize the lower body.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "5. Under the Fence (10x – 5x each direction) With feet shoulder width apart, cross arms over chest and slide under another imaginary fence. When going under the fence step as wide as possible and try to touch your chest or forearm to the top of your quadriceps. Keep your lower back straight and your chin up. Perform ten 4-count repetitions, alternating both legs (5x in each direction). Your feet should never cross at any time. Optional: position hands on thighs for stability. This movement targets the hips, lower body, lower back and core. When done correctly, this movement aides in hip mobility (adductors), spine alignment and flexibility.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "6. Open/Close the Gate (10x each leg) With feet shoulder width apart, hands resting on hips and core engaged, bring your right knee up to waist level and rotate your knee out (to your right) by opening your hip. Place your right foot on the ground at a 90-degree angle (pointed to the right). Bring your knee back up (hips should be open) then bring your knee in, place your right foot on the ground. Perform ten 4-count repetitions on each leg. This movement engages the hip flexors, gluteus medius/maximus and abdominal muscles, and aides in ankle stabilization.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "7. Good Morning (10x) With feet shoulder width apart, cross arms over chest. Slightly bend the knees, lean forward while rotating the hips to the back (imagine holding a bag a groceries and closing a car door with your backside). In this downward phase, the weight should be concentrated in the heels, with the back flat. Fold at the waist until you feel the stretch in the hamstrings and gluteal muscles (posterior chain). Keep your chin up and eyes looking forward as you complete the entire movement. When a stretch is attained, hold for a 4 count and straighten out by unfolding the waist slowly to the upright position. Perform ten 4-count repetitions. This movements engages the core, lower back and glutes.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "8. Heel Rocker (10x) With your legs and feet together, begin by rocking as far as possible on your toes and then rocking on your heels as far as possible. Keep your body straight as much as possible. Perform ten 4-count repetitions. This movement engages the ankles, calf and shins and can help prevent shin splints.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "9. Pendulum Leg Swing (10x each leg) Face forward with your feet underneath your hips. Lift your right leg out to the side of your body to a height that allows you to maintain an upright body position. Swing your right leg down, slightly bent and in front of your left leg then return it to the side. Perform ten 4-count repetitions on each leg. This movement aides in hip abduction (out) and adduction (inward, across body), increases balance and stabilizes the ankle.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "10. Soccer Kicks (10x each leg) Face forward and place your feet together. Turn your left foot at a 45-degree angle. Keep your shoulders relaxed and your back straight. Bend your right knee slightly and swing your right leg forward for a light stretch of the hamstring. Make a downward swing back through the middle and continue the swing behind you, like a pendulum. Focus on the swing as one slow fluid movement. Caution: Do not swing swiftly and attempt to force a stretch. Perform ten 4-count repetitions on each leg. This movement aides in hip mobility.",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "H1-H2 (PDF p.69-70)",
+  "notes": "Each step = one numbered warm-up with its full printed description. Rep counts are '4-count repetitions' as described in the text, e.g. '(10x – 5x each direction)'; reps left null since counts vary per drill and are in the text."
+ },
+ {
+  "id": "H-cooldowns",
+  "title": "Appendix H: Cool Downs (9 stretches)",
+  "category": "Cool-down",
+  "durationMinutes": null,
+  "equipment": [],
+  "steps": [
+   {
+    "text": "1. 2-minute walk to lower heart rate Immediately upon completing the workout, walk at a slow pace in an attempt to decrease your accelerated heart rate. Breathe in through your nose and out through your mouth and walk to slowly decrease your heart rate, breathing and blood pressure to pre-exercise levels. NOTE: The following stretches are progressive in nature. As you work through each stretch, breathe in through your nose and out through your mouth and hold the stretch through all ten “repetitions”. As you gently exhale, relax further and stretch more deeply. Perform each stretch for a minimum of 30 seconds. If you feel pain at any time relax the stretch.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "2. Shoulder Stretch (10x each arm) Face forward with your feet underneath your hips and your toes facing forward. Keep shoulders even as you complete this stretch. Extend right arm across chest reaching to the left. Place left hand on the right elbow to gently support the arm during this stretch. Feel the stretch in your right arm and shoulder. Inhale through your nose, and exhale through your mouth, as you complete this stretch. Perform ten 4-count stretches with each arm while maintaining this position for the entire count. This stretch targets the deltoid heads, rotator cuff muscles and some muscles in the upper back.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "3. Triceps Stretch (10x each arm) Face forward with your feet underneath your hips and your toes facing forward. Keep shoulders even as you complete this stretch. Bend right arm at elbow joint, lift arm next to your head. Position right fingers so they touch the shoulder blade area (if possible). Place left arm across top of head, and place left hand on the right elbow to gently support the arm during this stretch. Feel the stretch in your right triceps. Perform ten 4-count stretches with each arm while maintaining this position for the entire count. This stretch targets the triceps and the ligaments and tendons in the elbow.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "4. Quad Stretch (10x each leg) Face forward with your feet underneath your hips and your toes facing forward. Hold abdominal muscles in tightly for additional support. Bend right leg at knee. Grasp right foot behind you with right hand. Position both knees as close to each other as possible. Push hips forward. Feel the stretch in right quadriceps. Perform ten 4-count stretches with each leg while maintaining this position for the entire count. This stretch targets the quadriceps (4 different muscles) and the ligaments and tendons surrounding the knee.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "5. Seated Calf Stretch or Standing Calf Stretch (10x) The seated calf stretch can be performed while sitting on the ground, extend both legs in front of you. Keeping your back straight and hips rolled forward, cross your arms over your chest and lean slightly forward. Keep your legs straight but at the same time flex your toes back towards your body. The standing calf stretch can be performed while placing one leg behind you with toes pointed forward. Keeping the back knee straight and heels on the ground, lunge forward onto the front leg until a stretch is felt in the back leg. Perform ten 4-count stretches while maintaining this position for the entire count. This stretch targets the calf muscles (3 different muscles).",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "6. Butterfly Stretch (10x) Sitting on the ground, bend both knees and bring the soles of your feet together (so that your knees point to the sides). Slowly slide your heels as close to your body as possible without discomfort. Sitting evenly and keeping your back straight, take hold of your ankles, or wrap your hands around your feet. Lean forward slowly and press your knees down to the floor, until you feel a light stretch in your inner thighs. Do not bounce your legs, as this can damage the hips and groin. Perform ten 4-count stretches while maintaining this position for the entire count. This stretch targets muscles in the groin and the hip flexors.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "7. Modified Hurdler Stretch (10x each leg) Sitting on the ground, extend both legs in front of you. Pull one leg back toward your inner thigh as if you were sitting cross-legged. Keep the bottom of your foot on your inner thigh and your bent knee as close to the ground as possible. Point the toes on your extended foot upward. Lean forward from your lower back and reach for your toes with the opposite hand while extending your other hand behind you. Perform ten 4-count stretches on each leg while maintaining this position for the entire count. This stretch targets the hamstring (3 different muscles). If you’re able to grab your foot this stretch can also target the calf.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "8. Piriformis Stretch (10x each leg) Lie flat on your back to begin. Cross your left ankle over your right knee, as if you were crossing your legs while sitting. Lace your fingers together behind your right thigh. Make sure that your hands are not wet so that you can have the proper grip. Gently pull this knee toward your chest and press your left leg with your left elbow. Hold this position once you feel a stretch in your left buttock (IT band). Perform ten 4-count stretches on each leg while maintaining this position for the entire count. This stretch targets the glutes, hip flexors, groin and lower back. This stretch can aid in releasing tension on the sciatic nerve and can temporarily relieve hip and back pain.",
+    "durationSeconds": null,
+    "reps": null
+   },
+   {
+    "text": "9. Half Pretzel (10x each leg) Lie flat on your back to begin. Keep right leg straight with toe pointed upwards, maintaining a 180-degree straight line with the right leg and the upper torso. Move your left leg towards the right, completely across the body while creating a 90-degree angle at the knee of the left leg. Place your right hand on the knee of the left leg for stability and turn your neck, looking to the left, in the opposite direction of the left leg. Attempt to place the left leg (knee) on the ground while concentrating the stretch in the left hip, spine and core. Perform ten 4-count stretches on each leg while maintaining this position for the entire count.",
+    "durationSeconds": null,
+    "reps": null
+   }
+  ],
+  "sourceId": "S1",
+  "sourcePage": "H3-H4 (PDF p.71-72)",
+  "notes": "Each step = one numbered cool-down with its full printed description. Item 1 is '2-minute walk to lower heart rate'. Source NOTE: 'Perform each stretch for a minimum of 30 seconds. If you feel pain at any time relax the stretch.'"
+ }
+]

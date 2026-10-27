@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b0f14"/>
+  <!-- original neutral mark: a barbell silhouette -->
+  <g fill="#ffb300">
+    <rect x="96" y="160" width="40" height="192" rx="12"/>
+    <rect x="150" y="196" width="32" height="120" rx="10"/>
+    <rect x="182" y="244" width="148" height="24" rx="8"/>
+    <rect x="330" y="196" width="32" height="120" rx="10"/>
+    <rect x="376" y="160" width="40" height="192" rx="12"/>
+  </g>
+</svg>
